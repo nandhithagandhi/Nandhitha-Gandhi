@@ -2,13 +2,11 @@
 <div align="center">
 
 NANDHITHA GANDHI
-Software Engineer • LLM Engineer • ML Trainer
+Software Engineer | LLM Engineer | Teacher
 
 Integrated M.Tech @ VIT Chennai
 
-LinkedIn Email
-</div>
-
+GitHub LinkedIn Email
 ---
 
 ## About Me
