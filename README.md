@@ -2,7 +2,7 @@
 <div align="center">
 
 # NANDHITHA GANDHI
-### Software Engineer • LLM Engineer • ML Trainer
+### Software Engineer • LLM Engineer 
 **Integrated M.Tech @ VIT Chennai**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/nandhitha-gandhi-778591365)
