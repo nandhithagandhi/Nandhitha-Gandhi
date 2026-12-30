@@ -1,5 +1,4 @@
-# Nandhitha-Gandhi
-<div align="center">
+
 <div align="center">
 
 # Nandhitha Gandhi
