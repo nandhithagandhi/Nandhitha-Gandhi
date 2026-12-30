@@ -1,10 +1,12 @@
 
 <div align="center">
 
-# Nandhitha Gandhi
-**Software Engineer | LLM Engineer | Teacher**<br>
-M.Tech (Integrated) @ VIT Chennai
+NANDHITHA GANDHI
+Software Engineer • LLM Engineer • ML Trainer
 
+Integrated M.Tech @ VIT Chennai
+
+LinkedIn Email
 </div>
 
 ---
