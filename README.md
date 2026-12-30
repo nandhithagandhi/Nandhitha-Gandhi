@@ -20,6 +20,7 @@ I’m an Integrated M.Tech student at VIT Chennai, focused on building systems w
 
 ---
 
+
 ## Core Competencies
 
 | Role | Focus Areas |
