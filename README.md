@@ -2,7 +2,8 @@
 <div align="center">
 
 # Nandhitha Gandhi
-**Software Engineer · M.Tech (Integrated) @ VIT Chennai**
+**Software Engineer | LLM Engineer | Teacher**<br>
+M.Tech (Integrated) @ VIT Chennai
 
 </div>
 
