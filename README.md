@@ -1,31 +1,33 @@
 
 <div align="center">
 
-NANDHITHA GANDHI
-Software Engineer | LLM Engineer | Teacher
+# NANDHITHA GANDHI
+### Software Engineer | LLM Engineer | Teacher
+**Integrated M.Tech @ VIT Chennai**
 
-Integrated M.Tech @ VIT Chennai
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1200&color=00BFFF&center=true&vCenter=true&width=650&lines=Machine+Learning+%7C+Artificial+Intelligence;LLM+Engineering+%7C+Cloud+Engineering" alt="Machine Learning, AI, LLM Engineering, Cloud Engineering" />
 
-GitHub LinkedIn Email
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nandhithagandhi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/nandhitha-gandhi-778591365)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:nandhitha1401@gmail.com)
+
+</div>
+
 ---
 
-## About Me
-I’m an Integrated M.Tech student at VIT Chennai, focused on building systems with the help of AI. I enjoy adopting new technologies and using them to sharpen my problem-solving skills. I’m also open to teaching and hosting tech events.
+## About
+I’m an Integrated M.Tech student at VIT Chennai, focused on building systems with the help of AI. I enjoy adopting new technologies and using them to sharpen my problem-solving skills. I’m also open to teaching, hosting and group discussions.
 
-## Core Expertise
+---
 
-| Domain | Technologies | |
-|:--|:--|:--|
-| **Programming** | Java, Python, C, JavaScript | <img src="https://skillicons.dev/icons?i=java,py,c,js" height="28" alt="" /> |
-| **Intelligent Systems** | Machine Learning, scikit-learn, OpenCV | <img src="https://skillicons.dev/icons?i=sklearn,opencv" height="28" alt="" /> |
-| **Web** | HTML, CSS | <img src="https://skillicons.dev/icons?i=html,css" height="28" alt="" /> |
-| **Workflow** | Git, GitHub, VS Code | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="28" alt="" /> |
+## Core Competencies
 
-## Let’s Connect
+| Role | Focus Areas |
+|:--|:--|
+| **LLM Engineer** | Artificial Intelligence · LLM Engineering |
+| **Software Engineer** | Java · Python · C · Cloud Engineering |
+| **Teacher** | Machine Learning · Teaching · Hosting · Group Discussions |
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nandhitha-gandhi-778591365"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:nandhitha1401@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://skillicons.dev/icons?i=py,java,c,git,github,vscode&theme=dark" alt="Python, Java, C, Git, GitHub, VS Code" />
 </p>
-
-
