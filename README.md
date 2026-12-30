@@ -9,7 +9,7 @@
 ---
 
 ## About Me
-I’m an Integrated M.Tech student at VIT Chennai, focused on building systems with the help of AI. I enjoy adopting new technologies and using them to sharpen my problem-solving skills. I’m also open to teaching, hosting and group discussions.
+I’m an Integrated M.Tech student at VIT Chennai, focused on building systems with the help of AI. I enjoy adopting new technologies and using them to sharpen my problem-solving skills. I’m also open to teaching and hosting tech events.
 
 ## Core Expertise
 
